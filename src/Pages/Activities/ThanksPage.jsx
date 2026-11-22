@@ -324,6 +324,24 @@ export default function Thankyou() {
             </div>
           )}
 
+          {from === "padma-subrahmanyam" && (
+            <div className="workIntro">
+              <h1>You're Registered!</h1>
+
+              <p>
+                Thank you for registering for Arattai with Dr. Padma
+                Subrahmanyam. Your submission has been successfully received,
+                and our team is currently reviewing your registration. If your
+                entry is selected, you will receive an official confirmation
+                email from Team Super Chennai with further details about the
+                event. Please note that your participation will be considered
+                confirmed only after you receive the confirmation email. We
+                appreciate your interest and look forward to connecting with
+                you soon.
+              </p>
+            </div>
+          )}
+
 
           
 

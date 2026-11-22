@@ -41,6 +41,8 @@ export default function ArattaiWithPadmaSubramanyam() {
         try {
             setLoading(true);
 
+            // TODO: still posts to Karthik Kumar's endpoints (here and in verify-otp below), so
+            // Padma registrations land in his list. Switch once the Express API has a Padma route.
             await axios.post(
                 `${API_BASE_URL_API}/arattai-karthik-kumar/arattai-karthik-kumar/send-otp`,
                 {
@@ -102,7 +104,7 @@ export default function ArattaiWithPadmaSubramanyam() {
                 organisation: "",
             });
 
-            navigate("/thank-you", { state: { from: "karthik-kumar" } });
+            navigate("/thank-you", { state: { from: "padma-subrahmanyam" } });
         } catch (err) {
             toast.error(err?.response?.data?.message || "OTP verification failed");
         } finally {
@@ -115,30 +117,27 @@ export default function ArattaiWithPadmaSubramanyam() {
         {
             "@context": "https://schema.org",
             "@type": "Event",
-            name: "Arattai with Karthik Kumar",
+            name: "Arattai with Dr. Padma Subrahmanyam",
             description:
-                "Super Chennai Arattai with Karthik Kumar, actor, stand-up comedian and Evam co-founder, on his journey from Alaipayuthey to playing Dr. Vijay in Heart Beat.",
+                "Super Chennai Arattai with Dr. Padma Subrahmanyam, Padma Vibhushan Bharatanatyam icon, on her journey from Natya Shastra’s 108 karanas to Bharata Nrithyam.",
             image:
-                "https://www.superchennai.com/images/Karthik-Kumar-review-inner.jpeg",
-            startDate: "2026-11-14T11:00",
-            endDate: "2026-11-14T19:00",
+                "https://www.superchennai.com/images/arratai-padma-priya.jpg",
+            // Time from the banner ("05th Dec, 10:00 AM onwards"). TODO: add the venue once confirmed.
+            startDate: "2026-12-05T10:00+05:30",
             eventStatus: "https://schema.org/EventScheduled",
             eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
             location: {
                 "@type": "Place",
-                name: "LADY ANDAL SCHOOL",
+                name: "Chennai",
                 address: {
                     "@type": "PostalAddress",
-                    streetAddress:
-                        "Shenstone Park, 7, Harrington Rd, Chetpet, Chennai, Tamil Nadu 600031",
-                    addressLocality: "chennai",
-                    postalCode: "600031",
+                    addressLocality: "Chennai",
                     addressCountry: "IN",
                 },
             },
             performer: {
                 "@type": "Person",
-                name: "Karthik Kumar",
+                name: "Dr. Padma Subrahmanyam",
             },
         },
     ];
@@ -236,12 +235,12 @@ export default function ArattaiWithPadmaSubramanyam() {
                 <img
                     className="hidden sm:block w-full"
                     src="/images/arratai-padma-priya.jpg"
-                    alt="Arattai Event with Karthik Kumar"
+                    alt="Arattai Event with Dr. Padma Subrahmanyam"
                 />
                 <img
                     className="block sm:hidden w-full"
                     src="/images/artta--newww.jpeg"
-                    alt="Arattai Event with Karthik Kumar"
+                    alt="Arattai Event with Dr. Padma Subrahmanyam"
                 />
             </section>
 
@@ -277,7 +276,7 @@ export default function ArattaiWithPadmaSubramanyam() {
                             <h2 className="themelink-color formheadingtheme-arattai leading-tight md:leading-normal">
                                 Join Us for a Conversation with{" "}
                                 <br className="block md:hidden" />
-                                Karthik Kumar
+                                Dr. Padma Subrahmanyam
                             </h2>
                             <p className="text-gray-600 text-lg">
                                 On 05<sup>th</sup> Dec

@@ -41,10 +41,8 @@ export default function ArattaiWithPadmaSubramanyam() {
         try {
             setLoading(true);
 
-            // TODO: still posts to Karthik Kumar's endpoints (here and in verify-otp below), so
-            // Padma registrations land in his list. Switch once the Express API has a Padma route.
             await axios.post(
-                `${API_BASE_URL_API}/arattai-karthik-kumar/arattai-karthik-kumar/send-otp`,
+                `${API_BASE_URL_API}/arattai-padma-subrahmanyam/arattai-padma-subrahmanyam/send-otp`,
                 {
                     phone: `${form.countryCode}${form.phone}`,
                 },
@@ -87,7 +85,7 @@ export default function ArattaiWithPadmaSubramanyam() {
             setLoading(true);
 
             await axios.post(
-                `${API_BASE_URL_API}/arattai-karthik-kumar/arattai-karthik-kumar/verify-otp`,
+                `${API_BASE_URL_API}/arattai-padma-subrahmanyam/arattai-padma-subrahmanyam/verify-otp`,
                 payload,
             );
 

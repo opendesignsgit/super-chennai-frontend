@@ -399,6 +399,7 @@ import ArattaiBaradwajRanganExcell from "./Pages/Activities/ArattaiWithBaradwajR
 import ArattaiKarthiKumar from "./Pages/Activities/ArattaiWithkrathikKumar/ArattaiKarthiKumar";
 import ArattaiKarthiKumarExcell from "./Pages/Activities/ArattaiWithkrathikKumar/ArattaiKarthiKumarExcell";
 import ArattaiWithPadmaSubramanyam from "./Pages/Activities/ArattaiWithPadmaSubramanyam/ArattaiWithPadmaSubramanyam";
+import ArattaiPadmaSubrahmanyamExcell from "./Pages/Activities/ArattaiWithPadmaSubramanyam/ArattaiPadmaSubrahmanyamExcell";
 
 
 
@@ -813,8 +814,13 @@ function App() {
 
 
         <Route
-          path="/arattai-with-dr-padma-subrahmanyam/bharatanatyam-dancer" 
+          path="/arattai-with-dr-padma-subrahmanyam/bharatanatyam-dancer"
           element={<ArattaiWithPadmaSubramanyam />}
+        />
+
+        <Route
+          path="/arattai-with-dr-padma-subrahmanyam/bharatanatyam-dancer/list/sheet/live"
+          element={<ArattaiPadmaSubrahmanyamExcell />}
         />
 
 

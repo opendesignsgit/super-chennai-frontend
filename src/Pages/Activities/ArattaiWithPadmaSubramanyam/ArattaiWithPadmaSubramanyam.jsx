@@ -236,7 +236,7 @@ export default function ArattaiWithPadmaSubramanyam() {
                     alt="Arattai Event with Dr. Padma Subrahmanyam"
                 />
                 <img
-                    className="block sm:hidden w-full"
+                    className="block sm:hidden w-full mobilearrataiiamgeeee"
                     src="/images/artta--newww.jpeg"
                     alt="Arattai Event with Dr. Padma Subrahmanyam"
                 />

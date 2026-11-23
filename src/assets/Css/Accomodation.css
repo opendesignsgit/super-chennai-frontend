@@ -20,10 +20,12 @@
 }
 
 .accaodomationBannerSection.kishendasmain {
-  background: linear-gradient(180deg,
-      rgba(45, 8, 88, 0.95) 0%,
-      rgba(45, 8, 88, 0.85) 70%,
-      rgba(45, 8, 88, 0) 100%);
+  background: linear-gradient(
+    180deg,
+    rgba(45, 8, 88, 0.95) 0%,
+    rgba(45, 8, 88, 0.85) 70%,
+    rgba(45, 8, 88, 0) 100%
+  );
 }
 
 .accaodomationBannerSection .kishendas-desktop {
@@ -628,6 +630,10 @@
     /* object-position: bottom; */
   }
 
+  .accaodomationBannerSection img.mobilearrataiiamgeeee {
+    height: auto;
+  }
+
   .accaodomationBannerSection-manifesto img {
     height: 400px;
     object-fit: cover;
@@ -733,15 +739,13 @@
   }
 }
 
-
-
 .hero-section:has(img[alt="background-image"]) {
   display: flex;
   justify-content: flex-start;
   background: transparent;
 }
 
-@media (max-width:768px) {
+@media (max-width: 768px) {
   .accaodomationBannerSection.kishendasmain .kishendas-mobile {
     height: 800px;
   }

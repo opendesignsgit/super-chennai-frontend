@@ -399,6 +399,23 @@ export default function SuperChennaiEvents() {
             <div className="flex superchennaiEventsMainContainer">
               <a
                 className="superchennaiEventsSection"
+                href="https://chenzquiz.superchennai.com/"
+              >
+                <div
+                  className="flex flex-col items-center text-center "
+                  style={{ overflow: "hidden" }}
+                >
+                  <img
+                    src="/images/chennai-q.png"
+                    alt="Right Image"
+                    className="rounded-xl mb-3"
+                  />
+                  <p className="text-lg font-medium">Chenz Quiz</p>
+                </div>
+              </a>
+
+              <a
+                className="superchennaiEventsSection"
                 href="contest/majaa-quiz"
               >
                 <div

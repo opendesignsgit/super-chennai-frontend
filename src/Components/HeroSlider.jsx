@@ -222,13 +222,13 @@ const slides = [
     description: "Nulla vitae elit libero, a pharetra augue mollis interdum.",
   },
 
-    {
-    image: "/images/homepagearrataipadma.jpg",
-    link: "/arattai-with-dr-padma-subrahmanyam/bharatanatyam-dancer",
-    image1: "/images/mobilehomepagearrataipadma.jpeg",
-    title: "chennai's surfing",
-    description: "Nulla vitae elit libero, a pharetra augue mollis interdum.",
-  },
+  //   {
+  //   image: "/images/homepagearrataipadma.jpg",
+  //   link: "/arattai-with-dr-padma-subrahmanyam/bharatanatyam-dancer",
+  //   image1: "/images/mobilehomepagearrataipadma.jpeg",
+  //   title: "chennai's surfing",
+  //   description: "Nulla vitae elit libero, a pharetra augue mollis interdum.",
+  // },
 
 
 

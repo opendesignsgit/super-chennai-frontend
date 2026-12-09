@@ -166,24 +166,28 @@ export default function ArattaiWithPadmaSubramanyam() {
   //   id: index + 1,
   //   image: `/images/Karthik-Kumar/Karthik-Kumar (${index + 1}).jpg`,
   // }));
-  const mockUpcomingEvents = [
-    { id: 1, image: "/images/arattaiwithkarthikumar/img1.jpg" },
-    { id: 2, image: "/images/arattaiwithkarthikumar/img2.jpg" },
-    { id: 3, image: "/images/arattaiwithkarthikumar/img3.jpg" },
-    { id: 4, image: "/images/arattaiwithkarthikumar/img4.jpg" },
-    { id: 5, image: "/images/arattaiwithkarthikumar/img5.jpg" },
-    { id: 6, image: "/images/arattaiwithkarthikumar/img6.jpg" },
-    { id: 7, image: "/images/arattaiwithkarthikumar/img7.jpg" },
-    { id: 8, image: "/images/arattaiwithkarthikumar/img8.jpg" },
-    { id: 9, image: "/images/arattaiwithkarthikumar/img9.jpg" },
-    { id: 10, image: "/images/arattaiwithkarthikumar/img10.jpg" },
-    { id: 11, image: "/images/arattaiwithkarthikumar/img11.jpg" },
-    { id: 12, image: "/images/arattaiwithkarthikumar/img12.jpg" },
-    { id: 13, image: "/images/arattaiwithkarthikumar/img13.jpg" },
-    { id: 14, image: "/images/arattaiwithkarthikumar/img14.jpg" },
-    { id: 15, image: "/images/arattaiwithkarthikumar/img15.jpg" },
-    { id: 16, image: "/images/arattaiwithkarthikumar/img16.jpg" },
-  ];
+
+
+
+const mockUpcomingEvents = [
+  { id: 1, image: "/images/arattaiwithpadma/img1 (1).jpg" },
+  { id: 2, image: "/images/arattaiwithpadma/img1 (2).jpg" },
+  { id: 3, image: "/images/arattaiwithpadma/img1 (3).jpg" },
+  { id: 4, image: "/images/arattaiwithpadma/img1 (4).jpg" },
+  { id: 5, image: "/images/arattaiwithpadma/img1 (5).jpg" },
+  { id: 6, image: "/images/arattaiwithpadma/img1 (6).jpg" },
+  { id: 7, image: "/images/arattaiwithpadma/img1 (7).jpg" },
+  { id: 8, image: "/images/arattaiwithpadma/img1 (8).jpg" },
+  { id: 9, image: "/images/arattaiwithpadma/img1 (9).jpg" },
+  { id: 10, image: "/images/arattaiwithpadma/img1 (10).jpg" },
+  { id: 11, image: "/images/arattaiwithpadma/img1 (11).jpg" },
+  { id: 12, image: "/images/arattaiwithpadma/img1 (12).jpg" },
+  { id: 13, image: "/images/arattaiwithpadma/img1 (13).jpg" },
+  { id: 14, image: "/images/arattaiwithpadma/img1 (14).jpg" },
+  { id: 15, image: "/images/arattaiwithpadma/img1 (15).jpg" },
+  { id: 16, image: "/images/arattaiwithpadma/img1 (16).jpg" },
+];
+
 
   const [scrollDir, setScrollDir] = useState("left");
   const carouselRef = useRef();
@@ -322,7 +326,7 @@ export default function ArattaiWithPadmaSubramanyam() {
       </section>
 
       {/* ================= GALLERY ================= */}
-      {/* <div className="EventsCalendarMainSection mb-10">
+      <div className="EventsCalendarMainSection mb-10">
         <div
           className={`EventsCalenderBackground ${
             scrollDir === "right"
@@ -337,9 +341,7 @@ export default function ArattaiWithPadmaSubramanyam() {
         <div className="container max-w-7xl mx-auto px-4 flex flex-col items-center justify-center text-center EventsCalendarTitleMain">
           <h2>Media Highlights</h2>
           <p>
-            A collection of stage highlights, key interactions, audience Q&amp;A
-            moments, and felicitation memories from Arattai with Karthik
-            Rangan.
+          A curated gallery of photographs capturing memorable moments, experiences, and highlights.
           </p>
         </div>
 
@@ -405,7 +407,7 @@ export default function ArattaiWithPadmaSubramanyam() {
             </div>
           )}
         </div>
-      </div> */}
+      </div>
 
       <AnimatePresence>
         {showRegisterPopup && (

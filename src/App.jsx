@@ -282,6 +282,10 @@ import IconofthemonthFebAruna from "./Pages/Icon-of-the-month-feb-26";
 import Iconofthemontjahabar from "./Pages/Icon-of-the-month-jan-26";
 
 import IconofthemonthBharathwajRanga from "./Pages/icon-of-the-month-bharathwajrangan";
+import IconofthemonthPadmaSubrahmanyam from "./Pages/IconofthemonthPadmaSubrahmanyam";
+
+
+
 
 
 import Neighbourhoods from "./Pages/Neighbourhoods/neighbourhoods";
@@ -839,6 +843,12 @@ function App() {
           element={<IconofthemonthBharathwajRanga />}
         />
 
+         <Route
+          path="/icon-of-the-august-month-2026"
+          element={<IconofthemonthPadmaSubrahmanyam />}
+        />
+       
+       
 
 
         <Route

@@ -527,7 +527,7 @@
 
   .VolunteerBannerImage img {
     width: 90%;
-    width: 95%;
+    width: 100%;
     object-fit: cover;
     border-bottom-right-radius: 50px;
   }

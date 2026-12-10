@@ -384,7 +384,7 @@ export default function MargazhiMomentsContest() {
           <div className="relative z-10 grid grid-cols-1 md:grid-cols-2 items-center bg-white rounded-2xl shadow-xl overflow-hidden">
             <div className="relative h-full">
               <img
-                src="/images/events/margazhi-left.jpg"
+                src="/images/margazhi-left.jpg"
                 alt="Margazhi Moments Chennai"
                 className="w-full h-full object-cover min-h-[100px]"
               />

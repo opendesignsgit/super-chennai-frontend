@@ -476,6 +476,44 @@ const downloadSummerPhotographyXLS = () => {
 };
 
 
+const downloadMargazhiXLS = () => {
+  if (!margazhiData || margazhiData.length === 0) return;
+
+  const maxImages = Math.max(
+    ...margazhiData.map((d) => d.images?.length || 0)
+  );
+
+  const formattedData = margazhiData.map((d, i) => {
+    const { date, time } = formatDateTime(d.created_at);
+
+    const row = {
+      "S.No": i + 1,
+      Name: d.name || "",
+      Email: d.email || "",
+      Phone: d.country_code ? `${d.country_code} ${d.phone}` : d.phone || "",
+      Instagram: d.instagram_handle || d.instagramHandle || "",
+      Message: d.message || "",
+      Date: date,
+      Time: time,
+    };
+
+    for (let j = 0; j < maxImages; j++) {
+      row[`Image ${j + 1}`] = d.images?.[j]
+        ? `https://api.superchennai.com${d.images[j].path}`
+        : "";
+    }
+
+    return row;
+  });
+
+  const worksheet = XLSX.utils.json_to_sheet(formattedData);
+  const workbook = XLSX.utils.book_new();
+
+  XLSX.utils.book_append_sheet(workbook, worksheet, "Margazhi Month");
+  XLSX.writeFile(workbook, "Margazhi_Month_Entries.xlsx");
+};
+
+
   return (
     <>
       {/* Banner */}
@@ -582,6 +620,17 @@ const downloadSummerPhotographyXLS = () => {
                 className="bg-green-700 text-white px-4 py-2 rounded font-semibold hover:bg-green-800"
               >
                 ⬇ Download Summer Photography Entries
+              </button>
+            </div>
+          )}
+
+          {activeTab === "margazhi" && (
+            <div className="flex justify-end px-6 mb-4">
+              <button
+                onClick={downloadMargazhiXLS}
+                className="bg-green-700 text-white px-4 py-2 rounded font-semibold hover:bg-green-800"
+              >
+                ⬇ Download Margazhi Entries
               </button>
             </div>
           )}
@@ -898,6 +947,7 @@ function SimpleTable({ title, data, images, video, showMessage, description,cont
               <th>Email</th>
               <th>Phone</th>
               {title === "Hotshot Chennai" && <th>Instagram</th>}
+              {title === "Margazhi Month Submissions" && <th>Instagram</th>}
               {title === "Hotshot Chennai" && <th>Location</th>}
               {title === "Summer Photography" && <th>Location</th>}
 
@@ -937,6 +987,11 @@ function SimpleTable({ title, data, images, video, showMessage, description,cont
                   {title === "Hotshot Chennai" && (
                     <td className="break-all text-sm text-gray-700">
                       {d.linkedin_url?.trim() || "—"}
+                    </td>
+                  )}
+                  {title === "Margazhi Month Submissions" && (
+                    <td className="break-all text-sm text-gray-700">
+                      {(d.instagram_handle || d.instagramHandle)?.trim() || "—"}
                     </td>
                   )}
 

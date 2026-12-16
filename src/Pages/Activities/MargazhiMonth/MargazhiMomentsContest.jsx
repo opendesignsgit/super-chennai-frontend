@@ -102,9 +102,18 @@ export default function MargazhiMomentsContest() {
     email: "",
     phone: "",
     countryCode: "+91",
+    instagramHandle: "",
     message: "",
     consent: false,
   });
+
+  // 2. Basic validation helper (handle or instagram.com link)
+const isValidInstagram = (value) => {
+  const trimmed = value.trim();
+  if (!trimmed) return true; // optional field
+  // No spaces allowed; accepts @handle, username, or any instagram.com URL (profile, reel, post)
+  return !/\s/.test(trimmed) && trimmed.length <= 255;
+};
   const sanitizeInput = (str) => str.replace(/[<>]/g, "");
   const [images, setImages] = useState([null, null, null]);
 
@@ -141,6 +150,8 @@ export default function MargazhiMomentsContest() {
     e.preventDefault();
     setLoading(true);
 
+
+
     if (!form.name || !form.email || !form.phone) {
       return toast.error("Please fill all required fields");
     }
@@ -150,6 +161,15 @@ export default function MargazhiMomentsContest() {
 
     const phoneRegex = /^[0-9]{4,15}$/;
     const countryCodeRegex = /^\+\d{1,4}$/;
+
+    if (
+      form.instagramHandle.trim() &&
+      !isValidInstagram(form.instagramHandle)
+    ) {
+      toast.error("Please enter a valid Instagram handle or profile link");
+      setLoading(false);
+      return;
+    }
 
     if (
       !phoneRegex.test(form.phone) ||
@@ -176,6 +196,7 @@ export default function MargazhiMomentsContest() {
     payload.append("email", form.email);
     payload.append("phone", form.phone);
     payload.append("countryCode", form.countryCode);
+    payload.append("instagramHandle", sanitizeInput(form.instagramHandle.trim()));
     payload.append("message", sanitizeInput(form.message || ""));
     uploadedImages.forEach((img) => {
       payload.append("images", img.file);
@@ -201,6 +222,7 @@ export default function MargazhiMomentsContest() {
           email: "",
           phone: "",
           countryCode: "+91",
+          instagramHandle: "",
           message: "",
           consent: false,
         });
@@ -534,6 +556,21 @@ export default function MargazhiMomentsContest() {
                     onChange={handleChange}
                     rows="4"
                     placeholder="Tell us the story behind your photo"
+                    className="w-full border rounded-lg p-3 focus:ring-2 focus:ring-purple-500 outline-none"
+                  />
+                </div>
+
+                {/* 5. Form JSX-la input field */}
+                <div>
+                  <label className="block text-sm font-semibold text-gray-700 mb-1">
+                    Instagram Handle / Link (Optional)
+                  </label>
+                  <input
+                    type="text"
+                    name="instagramHandle"
+                    value={form.instagramHandle}
+                    onChange={handleChange}
+                    placeholder="@yourhandle or https://instagram.com/yourhandle"
                     className="w-full border rounded-lg p-3 focus:ring-2 focus:ring-purple-500 outline-none"
                   />
                 </div>

@@ -7614,7 +7614,7 @@ export const panesContent = [
   {
     id: 102400,
     name: "DinoVerse: A Prehistoric World of Dinosaurs in Chennai",
-    slug: "trending-chennai/dinoverse-dinosaurs-nexus-vijaya-mall-vadapalani",
+    slug: "dinoverse-dinosaurs-nexus-vijaya-mall-vadapalani",
 
     para: "The world of dinosaurs comes alive at DinoVerse, Nexus Vijaya Mall",
 

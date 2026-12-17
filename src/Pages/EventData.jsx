@@ -7625,7 +7625,7 @@ export const panesContent = [
     Homeimage: "/images/dinoverse-chennai-home.jpeg",
     image: "/images/dinoverse-chennai-detail.jpeg",
 
-    link: "/trending-chennai/trending-chennai/dinoverse-dinosaurs-nexus-vijaya-mall-vadapalani",
+    link: "/trending-chennai/dinoverse-dinosaurs-nexus-vijaya-mall-vadapalani",
 
     // duration: "Until 26th December 2026",
     // ageRestriction: "Open for All",

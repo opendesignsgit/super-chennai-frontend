@@ -7612,6 +7612,55 @@ The Chennai edition of Vijayotsavam 2025–26 promises an evening of iconic Tami
 
 export const panesContent = [
   {
+    id: 102400,
+    name: "DinoVerse: A Prehistoric World of Dinosaurs in Chennai",
+    slug: "dinoverse-nexus-vijaya-mall-vadapalani-chennai",
+
+    para: "The world of dinosaurs comes alive at DinoVerse, Nexus Vijaya Mall",
+
+    TrendingCalendarMonth: "December 2026",
+    TrendingCalendarTime: "12.00pm – 9.00pm",
+    TrendingCalendarCategory: "Events | Family | Entertainment | Chennai",
+
+    Homeimage: "/images/dinoverse-chennai-home.jpeg",
+    image: "/images/dinoverse-chennai-detail.jpeg",
+
+    link: "/trending-chennai/dinoverse-nexus-vijaya-mall-vadapalani-chennai",
+
+    // duration: "Until 26th December 2026",
+    // ageRestriction: "Open for All",
+    // language: "English",
+    genre: "Events | Family | Entertainment",
+    venue: "Nexus Vijaya Mall, 183, Arcot Road, Vadapalani, Chennai, Tamil Nadu – 600026 (near the Vadapalani Metro Station)",
+
+    trendingDetails: `
+<p><b>DinoVerse at Nexus Vijaya Mall, Vadapalani</b></p>
+<p>DinoVerse brings a prehistoric adventure to Nexus Vijaya Mall, Vadapalani, Chennai, with life-sized animatronic dinosaurs, themed displays and interactive attractions. The pop-up experience offers visitors an opportunity to explore the world of dinosaurs through engaging activities, VR experiences and fun rides, making it an entertaining outing for children and families.</p>
+
+<p><b>Highlights</b></p>
+<p>Life-sized animatronics (such as T-Rex, Brachiosaurus, Triceratops, Stegosaurus and Pterodactyl) are showcased at DinoVerse alongside various interactive facilities (for example, fossil hunting, volcano and virtual reality).</p>
+
+<p><b>Prices</b></p>
+<p>Tickets can be purchased for ₹250 each. Alternatively, tickets can be booked through an app for just ₹200. Prices for two people is ₹450. Group tickets (for up to 6 people) are available for ₹1,250.</p>
+<p>Additional charges apply for both dino-rides (₹100) and virtual reality (₹100 per person).</p>
+
+<p><b>When open:</b> Until 26th December 2026 (between 12.00pm and 9.00pm).</p>
+
+<p><b>Address:</b> 183, Arcot Road, Vadapalani, Chennai, Tamil Nadu – 600026 (near the Vadapalani Metro Station).</p>
+<p><b>Opening times:</b> 10.00am – 10.00pm every day.</p>
+<p><b>Parking:</b> Parking is available (and chargeable) at the mall</p>
+`,
+
+    TrendingLink: "",
+    YoutubeLink: "",
+
+    meta: {
+      title: "DinoVerse: A Prehistoric World of Dinosaurs in Chennai",
+      desc: "The world of dinosaurs comes alive at DinoVerse, Nexus Vijaya Mall, Vadapalani, with life-sized animatronics for a family outing until December 26, 2026.",
+      url: "https://www.superchennai.com/trending-chennai/dinoverse-nexus-vijaya-mall-vadapalani-chennai",
+    },
+  },
+  {
     id: 102399,
     name: "Smart traffic lights in Chennai by December 2026",
     slug: "chennai-smart-traffic-signals",

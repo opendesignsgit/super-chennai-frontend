@@ -7614,7 +7614,7 @@ export const panesContent = [
   {
     id: 102400,
     name: "DinoVerse: A Prehistoric World of Dinosaurs in Chennai",
-    slug: "dinoverse-nexus-vijaya-mall-vadapalani-chennai",
+    slug: "trending-chennai/dinoverse-dinosaurs-nexus-vijaya-mall-vadapalani",
 
     para: "The world of dinosaurs comes alive at DinoVerse, Nexus Vijaya Mall",
 
@@ -7625,7 +7625,7 @@ export const panesContent = [
     Homeimage: "/images/dinoverse-chennai-home.jpeg",
     image: "/images/dinoverse-chennai-detail.jpeg",
 
-    link: "/trending-chennai/dinoverse-nexus-vijaya-mall-vadapalani-chennai",
+    link: "/trending-chennai/trending-chennai/dinoverse-dinosaurs-nexus-vijaya-mall-vadapalani",
 
     // duration: "Until 26th December 2026",
     // ageRestriction: "Open for All",

@@ -284,10 +284,6 @@ import Iconofthemontjahabar from "./Pages/Icon-of-the-month-jan-26";
 import IconofthemonthBharathwajRanga from "./Pages/icon-of-the-month-bharathwajrangan";
 import IconofthemonthPadmaSubrahmanyam from "./Pages/IconofthemonthPadmaSubrahmanyam";
 
-
-
-
-
 import Neighbourhoods from "./Pages/Neighbourhoods/neighbourhoods";
 import PrideofChennai from "./Pages/PrideofChennai";
 import PropertiesPage from "./Pages/Properties/PropertiesPage";
@@ -399,13 +395,11 @@ import IconofthemonthArunJain from "./Pages/icon-of-the-month-arunjain";
 import ArattaiWithBaradwajRangan from "./Pages/Activities/ArattaiWithBaradwajRangan/ArattaiWithBaradwajRangan";
 import ArattaiBaradwajRanganExcell from "./Pages/Activities/ArattaiWithBaradwajRangan/ArattaiBaradwajRanganExcell";
 
-
 import ArattaiKarthiKumar from "./Pages/Activities/ArattaiWithkrathikKumar/ArattaiKarthiKumar";
 import ArattaiKarthiKumarExcell from "./Pages/Activities/ArattaiWithkrathikKumar/ArattaiKarthiKumarExcell";
 import ArattaiWithPadmaSubramanyam from "./Pages/Activities/ArattaiWithPadmaSubramanyam/ArattaiWithPadmaSubramanyam";
 import ArattaiPadmaSubrahmanyamExcell from "./Pages/Activities/ArattaiWithPadmaSubramanyam/ArattaiPadmaSubrahmanyamExcell";
-
-
+import CarTreasureHunt2026 from "./Pages/Activities/CarTreasureHunt2026/CarTreasureHunt2026";
 
 function App() {
   const [isOpen, setIsOpen] = useState(true);
@@ -659,11 +653,12 @@ function App() {
 
       {pathname !== "/manifesto-admin-all-doc-secure-datas" &&
         pathname !==
-        "/arattai-with-jahabar-sadique/chai-kings-founder-admin-all-entry" && (
+          "/arattai-with-jahabar-sadique/chai-kings-founder-admin-all-entry" && (
           <div
             ref={stickyRef}
-            className={`stickyIconsContainer ${footerReached ? "footerreached" : ""
-              }`}
+            className={`stickyIconsContainer ${
+              footerReached ? "footerreached" : ""
+            }`}
           >
             <a
               className="linkedin-sc"
@@ -751,14 +746,15 @@ function App() {
         <div
           id="hotshots-event-tab"
           ref={stickyRef}
-          className={`super-chennai-contest pointcastSticky nammaStorieslink hotshots-event-contest${footerReached ? "footerreached" : ""
-            } bubble-master`}
+          className={`super-chennai-contest pointcastSticky nammaStorieslink hotshots-event-contest${
+            footerReached ? "footerreached" : ""
+          } bubble-master`}
         >
           <a href="https://letstalkchennai.com/">
             <img
               src="/images/letstalkhomeicon.png"
               alt=""
-            // className="bubble-glow" // 🔥 UPGRADED CLASS
+              // className="bubble-glow" // 🔥 UPGRADED CLASS
             />
           </a>
 
@@ -816,7 +812,6 @@ function App() {
           element={<ArattaiKarthiKumarExcell />}
         />
 
-
         <Route
           path="/arattai-with-dr-padma-subrahmanyam/bharatanatyam-dancer"
           element={<ArattaiWithPadmaSubramanyam />}
@@ -826,7 +821,6 @@ function App() {
           path="/arattai-with-dr-padma-subrahmanyam/bharatanatyam-dancer/list/sheet/live"
           element={<ArattaiPadmaSubrahmanyamExcell />}
         />
-
 
         <Route
           path="/arattai-with-baradwaj-rangan-film-critic"
@@ -843,13 +837,10 @@ function App() {
           element={<IconofthemonthBharathwajRanga />}
         />
 
-         <Route
+        <Route
           path="/icon-of-the-august-month-2026"
           element={<IconofthemonthPadmaSubrahmanyam />}
         />
-       
-       
-
 
         <Route
           path="/ArattaiArunJainExcell"
@@ -1207,6 +1198,12 @@ function App() {
           element={<Iconsofthemonth />}
         />
         <Route path="/car-treasure-hunt" element={<CarRally />} />
+
+        <Route
+          path="/contest/cartreasurehunt2026"
+          element={<CarTreasureHunt2026 />}
+        />
+
         <Route path="/carrallyform-hidedpage" element={<CarRallyForm />} />
         <Route path="/carrallyformcheckout" element={<TicketCheckout />} />
         <Route path="/kite-festival-day-3" element={<KiteFestivalDay3 />} />

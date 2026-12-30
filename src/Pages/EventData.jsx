@@ -7612,6 +7612,60 @@ The Chennai edition of Vijayotsavam 2025–26 promises an evening of iconic Tami
 
 export const panesContent = [
   {
+    id: 1024002,
+    name: "Dubai Miracle Garden Vibes Are Now Blooming in Chennai! ",
+    slug: "dubai-style-miracle-garden-now-in-chennai",
+
+    para: "Chennai is about to bloom in an entirely new way! Inspired by the enchanting",
+
+    TrendingCalendarMonth: "Dec 30, 2026 – Jan 31, 2027",
+    TrendingCalendarTime: "4:00 PM – 10:00 PM",
+    TrendingCalendarCategory: "Events",
+
+    Homeimage: "/images/trendingChennai/bloomhomepage.jpeg",
+    image: "/images/trendingChennai/bloomdetailpage.jpeg",
+
+    link: "/trending-chennai/dinoverse-dinosaurs-nexus-vijaya-mall-vadapalani",
+
+    // duration: "Until 26th December 2026",
+    // ageRestriction: "Open for All",
+    // language: "English",
+    genre: "Events | Family | Entertainment",
+    venue:
+      "Taylor's Road Signal, Kilpauk, Chennai",
+
+    trendingDetails: `
+<p>Chennai is about to bloom in an entirely new way! Inspired by the enchanting floral displays of Dubai Miracle Garden, World of Garden is bringing a colourful world of flowers, creative installations and family-friendly attractions to Kilpauk.</p>
+
+<p>Opening on December 30, 2026, this month-long exhibition promises a visual treat with beautifully designed floral arches, flower tunnels, heart-shaped installations and larger-than-life sculptures.</p>
+
+<p>But there's more to wander into. From the magical Miracle Street and Miracle Tunnel to a Snow Kingdom, amusement rides, games and food stalls, there's something to make the visit memorable for everyone.</p>
+
+<p>Whether it's a family outing, an evening with friends or simply a chance to capture some beautiful photographs, this garden-themed attraction offers a different way to spend an evening in Chennai.</p>
+
+<p><b>Event Details</b></p>
+<ul>
+  <li><b>Venue:</b> Taylor's Road Signal, Kilpauk, Chennai</li>
+  <li><b>Dates:</b> December 30, 2026 – January 31, 2027</li>
+  <li><b>Timings:</b> 4:00 PM – 10:00 PM</li>
+  <li><b>Reported Entry Fee:</b> Approximately ₹120 (confirm at the venue)</li>
+</ul>
+
+<p>A little floral magic is making its way to Chennai. Perhaps your next evening plan is already in bloom!</p>
+
+<p><b>Note:</b> Ticket prices and additional activity charges may vary.</p>
+`,
+
+    TrendingLink: "",
+    YoutubeLink: "",
+
+    meta: {
+      title: "Dubai Miracle Garden Vibes Are Now Blooming in Chennai!",
+      desc: "No passport, no packing! Catch Dubai Miracle Garden vibes in Kilpauk, Chennai, where flower tunnels, giant sculptures and a Snow Kingdom await your family.",
+      url: "https://www.superchennai.com/trending-chennai/dubai-style-miracle-garden-now-in-chennai",
+    },
+  },
+  {
     id: 102400,
     name: "DinoVerse: A Prehistoric World of Dinosaurs in Chennai",
     slug: "dinoverse-dinosaurs-nexus-vijaya-mall-vadapalani",
@@ -7631,7 +7685,8 @@ export const panesContent = [
     // ageRestriction: "Open for All",
     // language: "English",
     genre: "Events | Family | Entertainment",
-    venue: "Nexus Vijaya Mall, 183, Arcot Road, Vadapalani, Chennai, Tamil Nadu – 600026 (near the Vadapalani Metro Station)",
+    venue:
+      "Nexus Vijaya Mall, 183, Arcot Road, Vadapalani, Chennai, Tamil Nadu – 600026 (near the Vadapalani Metro Station)",
 
     trendingDetails: `
 <p><b>DinoVerse at Nexus Vijaya Mall, Vadapalani</b></p>
@@ -7774,8 +7829,7 @@ Chennai will be equipped with an Intelligent Transportation System (ITS) by Dece
     // ageRestriction: "Open for All",
     // language: "English",
     genre: "Chennai updates",
-    venue:
-      "",
+    venue: "",
 
     trendingDetails: `
 
